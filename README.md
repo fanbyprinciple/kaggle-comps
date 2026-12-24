@@ -10,14 +10,14 @@ _Last refreshed 2026-12-24 with `update_tracker.py`._
 | Competition | Subs | Best public | Rank | Last submission | Notebooks |
 |---|---|---|---|---|---|
 | [OFC 2027 fibre-optic vehicle detection](https://www.kaggle.com/competitions/ofc-2027-ml-challenge-fibre-optic-vehicle-detection) | 2 | 0.31110 | 65 / 163 | 2026-12-24 | [ofc-2027-das-that-remembers-the-last-platoon](https://www.kaggle.com/code/fanbyprinciple/ofc-2027-das-that-remembers-the-last-platoon) |
-| [Playground S6E12](https://www.kaggle.com/competitions/playground-series-s6e12) | 1 | 0.84471 | 72 / 2741 | 2026-12-23 | [s6e12-narwhal-super-blend-fork](https://www.kaggle.com/code/fanbyprinciple/s6e12-narwhal-super-blend-fork), [s6e12-part4-oof-gentf-bag-fork](https://www.kaggle.com/code/fanbyprinciple/s6e12-part4-oof-gentf-bag-fork), [s6e12-six-ways-blend-fork](https://www.kaggle.com/code/fanbyprinciple/s6e12-six-ways-blend-fork) |
-| [Name That LLM](https://www.kaggle.com/competitions/name-that-llm) | 2 | 0.765 | 1113 / 11302 | 2026-12-24 | [name-that-llm-bi-cluster-fork](https://www.kaggle.com/code/fanbyprinciple/name-that-llm-bi-cluster-fork) |
-| [Santa 2026](https://www.kaggle.com/competitions/santa-2026) | 1 | 124132 | 1855 / 7340 | 2026-12-23 | - |
-| [Novartis breast cancer](https://www.kaggle.com/competitions/novartis-breastcancer) | 2 | 0.71 | 542 / 3542 | 2026-12-23 | [novartis-bc-v15-survival-ensemble-offline](https://www.kaggle.com/code/fanbyprinciple/novartis-bc-v15-survival-ensemble-offline), [novartis-bc-pfs-rank-blend-leak-free](https://www.kaggle.com/code/fanbyprinciple/novartis-bc-pfs-rank-blend-leak-free) |
-| [PTCG AI battle (simulation)](https://www.kaggle.com/competitions/the-pokemon-company-ptcg-ai-battle-challenge-playground) | 2 | 829.4 | 438 / 1168 | 2026-12-23 | [ptcg-unified-pimc-agent-fork](https://www.kaggle.com/code/fanbyprinciple/ptcg-unified-pimc-agent-fork) |
+| [Playground S6E12](https://www.kaggle.com/competitions/playground-series-s6e12) | 2 | 0.84471 | 73 / 2743 | 2026-12-24 | [s6e12-six-ways-to-blend-scored-out-of-fold](https://www.kaggle.com/code/fanbyprinciple/s6e12-six-ways-to-blend-scored-out-of-fold), [s6e12-narwhal-super-blend-fork](https://www.kaggle.com/code/fanbyprinciple/s6e12-narwhal-super-blend-fork), [s6e12-part4-oof-gentf-bag-fork](https://www.kaggle.com/code/fanbyprinciple/s6e12-part4-oof-gentf-bag-fork), [s6e12-six-ways-blend-fork](https://www.kaggle.com/code/fanbyprinciple/s6e12-six-ways-blend-fork) |
+| [Name That LLM](https://www.kaggle.com/competitions/name-that-llm) | 2 | 0.765 | 1147 / 11309 | 2026-12-24 | [name-that-llm-bi-cluster-fork](https://www.kaggle.com/code/fanbyprinciple/name-that-llm-bi-cluster-fork) |
+| [Santa 2026](https://www.kaggle.com/competitions/santa-2026) | 1 | 124132 | 1864 / 7346 | 2026-12-23 | - |
+| [Novartis breast cancer](https://www.kaggle.com/competitions/novartis-breastcancer) | 2 | 0.71 | 548 / 3561 | 2026-12-23 | [novartis-bc-v15-survival-ensemble-offline](https://www.kaggle.com/code/fanbyprinciple/novartis-bc-v15-survival-ensemble-offline), [novartis-bc-pfs-rank-blend-leak-free](https://www.kaggle.com/code/fanbyprinciple/novartis-bc-pfs-rank-blend-leak-free) |
+| [PTCG AI battle (simulation)](https://www.kaggle.com/competitions/the-pokemon-company-ptcg-ai-battle-challenge-playground) | 2 | 842.8 | 412 / 1170 | 2026-12-23 | [ptcg-does-deeper-pimc-search-pay-off](https://www.kaggle.com/code/fanbyprinciple/ptcg-does-deeper-pimc-search-pay-off), [ptcg-unified-pimc-agent-fork](https://www.kaggle.com/code/fanbyprinciple/ptcg-unified-pimc-agent-fork) |
 <!-- tracker:end -->
 
-Ranks come from the public leaderboard. Public notebooks: OFC 2027, both Novartis notebooks and the Name That LLM time-guard fork. The others are unchanged forks of public work, kept private; their links work only for the account owner. Final standings use the private leaderboard, which can differ a lot, especially in small-test competitions such as OFC.
+Ranks come from the public leaderboard. Public notebooks: OFC 2027, S6E12 out-of-fold blend comparison, PTCG deeper-PIMC A/B, both Novartis notebooks and the Name That LLM time-guard fork. The others are unchanged forks of public work, kept private; their links work only for the account owner. Final standings use the private leaderboard, which can differ a lot, especially in small-test competitions such as OFC.
 
 ## Notes per competition
 
@@ -35,10 +35,12 @@ Ranks come from the public leaderboard. Public notebooks: OFC 2027, both Novarti
 
 </details>
 
-<details><summary><b>Playground S6E12</b> (<code>fork_s6e12_*</code>)</summary>
+<details><summary><b>Playground S6E12</b> (<code>s6e12-oof-blend/</code>)</summary>
 
-- Forks of public blends (narwhal super blend, part-4 OOF GenTF bag, six-ways blend).
-- **Best public:** 0.84471. Deadline 2026-12-31.
+- **Public notebook:** [Six ways to blend, scored out-of-fold](https://www.kaggle.com/code/fanbyprinciple/s6e12-six-ways-to-blend-scored-out-of-fold). It scores the six blend operations from "Six Ways to Blend" with nested CV on Part 4's 265 OOF members.
+- **Finding:** the 265-member logistic stack beats every operation in all 5 folds, by 30–90 ×1e-5 AUC. Unweighted means get worse as members are added, and the clipped residual is the worst.
+- **Public LB:** 0.83883 for the CV-only stack. The best public, 0.84471, is a NARWHAL fork tuned on public-LB feedback.
+- **Final selection:** pick both, one robust and one LB-tuned. Deadline 2026-12-31.
 
 </details>
 
@@ -56,7 +58,14 @@ Ranks come from the public leaderboard. Public notebooks: OFC 2027, both Novarti
 
 </details>
 
-<details><summary><b>Novartis breast cancer / PTCG battle</b></summary>
+<details><summary><b>PTCG battle</b></summary>
+
+- **Public notebook:** [Does deeper PIMC search pay off?](https://www.kaggle.com/code/fanbyprinciple/ptcg-does-deeper-pimc-search-pay-off). It is a seat-swapped A/B test of 6/4 determinizations over the top 4 moves, against 3/2 over the top 3.
+- **Result:** no gain. Head-to-head 0.505 over 200 BO3 matches (95% CI [0.436, 0.574]); against the fixed panel 0.956 vs 0.978. The original agent is kept.
+
+</details>
+
+<details><summary><b>Novartis breast cancer / PTCG ladder entries</b></summary>
 
 - This work lives outside this repo, in `../novartis-bc/` and `../ptcg/`.
 - **Novartis:** best public 0.71.
@@ -76,6 +85,7 @@ This repo holds only our own code and our modifications. The public notebooks we
 
 - **OFC 2027:** `ofc2027/work/base.py`, `lib.py` and most of the notebook in `ofc2027/mine/` derive from [dxeeeee / Local DAS and Stokes Templates](https://www.kaggle.com/code/dxeeeee/ofc-2027-local-das-and-stokes-templates). Our additions are the DAS cycle memory, the waterfall and the `exp*.py` ablations.
 - **Name That LLM:** forked from [lightningv08 / 0.766 bi-cluster](https://www.kaggle.com/code/lightningv08/0-766-bi-cluster-phi-4-qwen3-14b-qwen3-8-27b). Only our time-guard patch, `fork_ntl_guard/make_guard.py`, is here.
+- **S6E12 out-of-fold blend notebook:** its member loader (one cell) is goodpjw2008's Part 4 code, credited in the notebook. The six operations follow realvisheshbhardawaj's definitions.
 - **S6E12 forks:** these were unchanged runs of [NARWHAL](https://www.kaggle.com/code/omralinovtllama/s6e12-narwhal-public-super-blend), [Part 4 OOF + GenTF bag](https://www.kaggle.com/code/goodpjw2008/s6e12-part-4-265-oof-gentf-bag-lb-0-84470) and [Six ways to blend](https://www.kaggle.com/code/realvisheshbhardawaj/s6e12-0-84471-six-ways-to-blend-predictions).
 - **Novartis V15:** forked from [matterhorn3838 / novartis-frontier-program](https://www.kaggle.com/code/matterhorn3838/novartis-frontier-program).
 - **PTCG:** forked from [matterhorn3838's unified PIMC agent](https://www.kaggle.com/code/matterhorn3838/pokemon-challenge-updated-dsubmission-1175-2-lb).
