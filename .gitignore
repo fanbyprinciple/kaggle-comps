@@ -1,0 +1,29 @@
+# competition data (large, licensed; re-download with the Kaggle CLI)
+**/data/
+*.zip
+*.kaggle-partial
+# caches and generated predictions
+*.pkl
+*.npz
+*.parquet
+logs/**/*.csv
+**/out/
+**/out2/
+**/kout*/
+ofc2027/mine/push/
+*.png
+!docs/*.png
+__pycache__/
+.ipynb_checkpoints/
+# other people's public notebooks (pulled for reference; linked in README instead)
+pub_*/
+ofc2027/pub/
+santa-2026/out/
+santa-2026/submission_merged.csv
+ofc2027/kin
+# unchanged copies of other people's notebooks / pipeline code (linked in README instead)
+fork_s6e12_*/
+fork_ntl/
+fork_ntl_guard/*.ipynb
+fork_ntl_guard/kernel-metadata.json
+logs/

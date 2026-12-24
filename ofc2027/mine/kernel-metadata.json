@@ -1,0 +1,16 @@
+{
+  "id": "fanbyprinciple/ofc-2027-das-that-remembers-the-last-platoon",
+  "title": "OFC 2027 | DAS that remembers the last platoon",
+  "code_file": "ofc-2027-das-that-remembers-the-last-platoon.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [],
+  "kernel_sources": [],
+  "competition_sources": ["ofc-2027-ml-challenge-fibre-optic-vehicle-detection"],
+  "model_sources": []
+}
