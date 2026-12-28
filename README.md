@@ -5,19 +5,41 @@ This repo tracks the Kaggle competitions we have submitted to under the account 
 ## Status
 
 <!-- tracker:start -->
-_Last refreshed 2026-12-24 with `update_tracker.py`._
+_Last refreshed 2026-12-28 with `update_tracker.py`._
 
 | Competition | Subs | Best public | Rank | Last submission | Notebooks |
 |---|---|---|---|---|---|
-| [OFC 2027 fibre-optic vehicle detection](https://www.kaggle.com/competitions/ofc-2027-ml-challenge-fibre-optic-vehicle-detection) | 2 | 0.31110 | 65 / 163 | 2026-12-24 | [ofc-2027-das-that-remembers-the-last-platoon](https://www.kaggle.com/code/fanbyprinciple/ofc-2027-das-that-remembers-the-last-platoon) |
-| [Playground S6E12](https://www.kaggle.com/competitions/playground-series-s6e12) | 2 | 0.84471 | 73 / 2743 | 2026-12-24 | [s6e12-six-ways-to-blend-scored-out-of-fold](https://www.kaggle.com/code/fanbyprinciple/s6e12-six-ways-to-blend-scored-out-of-fold), [s6e12-narwhal-super-blend-fork](https://www.kaggle.com/code/fanbyprinciple/s6e12-narwhal-super-blend-fork), [s6e12-part4-oof-gentf-bag-fork](https://www.kaggle.com/code/fanbyprinciple/s6e12-part4-oof-gentf-bag-fork), [s6e12-six-ways-blend-fork](https://www.kaggle.com/code/fanbyprinciple/s6e12-six-ways-blend-fork) |
-| [Name That LLM](https://www.kaggle.com/competitions/name-that-llm) | 2 | 0.765 | 1147 / 11309 | 2026-12-24 | [name-that-llm-bi-cluster-fork](https://www.kaggle.com/code/fanbyprinciple/name-that-llm-bi-cluster-fork) |
-| [Santa 2026](https://www.kaggle.com/competitions/santa-2026) | 1 | 124132 | 1864 / 7346 | 2026-12-23 | - |
-| [Novartis breast cancer](https://www.kaggle.com/competitions/novartis-breastcancer) | 2 | 0.71 | 548 / 3561 | 2026-12-23 | [novartis-bc-v15-survival-ensemble-offline](https://www.kaggle.com/code/fanbyprinciple/novartis-bc-v15-survival-ensemble-offline), [novartis-bc-pfs-rank-blend-leak-free](https://www.kaggle.com/code/fanbyprinciple/novartis-bc-pfs-rank-blend-leak-free) |
-| [PTCG AI battle (simulation)](https://www.kaggle.com/competitions/the-pokemon-company-ptcg-ai-battle-challenge-playground) | 2 | 842.8 | 412 / 1170 | 2026-12-23 | [ptcg-does-deeper-pimc-search-pay-off](https://www.kaggle.com/code/fanbyprinciple/ptcg-does-deeper-pimc-search-pay-off), [ptcg-unified-pimc-agent-fork](https://www.kaggle.com/code/fanbyprinciple/ptcg-unified-pimc-agent-fork) |
+| [OFC 2027 fibre-optic vehicle detection](https://www.kaggle.com/competitions/ofc-2027-ml-challenge-fibre-optic-vehicle-detection) | 2 | 0.31110 | 74 / 184 | 2026-12-24 | [ofc-2027-das-that-remembers-the-last-platoon](https://www.kaggle.com/code/fanbyprinciple/ofc-2027-das-that-remembers-the-last-platoon) |
+| [Playground S6E12](https://www.kaggle.com/competitions/playground-series-s6e12) | 2 | 0.84471 | 181 / 3121 | 2026-12-24 | [s6e12-six-ways-to-blend-scored-out-of-fold](https://www.kaggle.com/code/fanbyprinciple/s6e12-six-ways-to-blend-scored-out-of-fold), [s6e12-narwhal-super-blend-fork](https://www.kaggle.com/code/fanbyprinciple/s6e12-narwhal-super-blend-fork), [s6e12-part4-oof-gentf-bag-fork](https://www.kaggle.com/code/fanbyprinciple/s6e12-part4-oof-gentf-bag-fork), [s6e12-six-ways-blend-fork](https://www.kaggle.com/code/fanbyprinciple/s6e12-six-ways-blend-fork) |
+| [Name That LLM](https://www.kaggle.com/competitions/name-that-llm) | 2 | 0.765 | 2430 / 11858 | 2026-12-24 | [name-that-llm-bi-cluster-fork](https://www.kaggle.com/code/fanbyprinciple/name-that-llm-bi-cluster-fork) |
+| [Santa 2026](https://www.kaggle.com/competitions/santa-2026) | 1 | 124132 | 2589 / 7879 | 2026-12-23 | - |
+| [Novartis breast cancer](https://www.kaggle.com/competitions/novartis-breastcancer) | 2 | 0.71 | 964 / 4461 | 2026-12-23 | [novartis-bc-v15-survival-ensemble-offline](https://www.kaggle.com/code/fanbyprinciple/novartis-bc-v15-survival-ensemble-offline), [novartis-bc-pfs-rank-blend-leak-free](https://www.kaggle.com/code/fanbyprinciple/novartis-bc-pfs-rank-blend-leak-free) |
+| [PTCG AI battle (simulation)](https://www.kaggle.com/competitions/the-pokemon-company-ptcg-ai-battle-challenge-playground) | 2 | 842.1 | 428 / 1217 | 2026-12-23 | [ptcg-does-deeper-pimc-search-pay-off](https://www.kaggle.com/code/fanbyprinciple/ptcg-does-deeper-pimc-search-pay-off), [ptcg-unified-pimc-agent-fork](https://www.kaggle.com/code/fanbyprinciple/ptcg-unified-pimc-agent-fork) |
 <!-- tracker:end -->
 
 Ranks come from the public leaderboard. Public notebooks: OFC 2027, S6E12 out-of-fold blend comparison, PTCG deeper-PIMC A/B, both Novartis notebooks and the Name That LLM time-guard fork. The others are unchanged forks of public work, kept private; their links work only for the account owner. Final standings use the private leaderboard, which can differ a lot, especially in small-test competitions such as OFC.
+
+## Writeup competitions (entered, judged on a Kaggle Writeup)
+
+These have no leaderboard score, so `update_tracker.py` doesn't cover them. Checked 2026-12-28 from each competition's rules pages.
+
+| Competition | Deadline (UTC) | Deliverable | Judging | Status |
+|---|---|---|---|---|
+| [Physical Engineering's Last Exam](https://www.kaggle.com/competitions/physical-engineerings-last-exam) ($400k) | **2027-01-05** | Writeup ≤2,000 words with the commit SHA at the top; 3 figures (architecture, score-vs-cost, dev failure breakdown); public Apache/MIT GitHub agent harness (`submission.yaml`, `serve.py`, `harness.py`, passes `kit check`) | Stage 1 rubric (insight 25, engineering reasoning 25, cross-model 15, efficiency 20, clarity 15), top 100 → Stage 2 on 56 hidden tasks | not started |
+| [NFL Big Data Bowl 2027](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027) ($100k) | **2027-01-06** | Writeup ≤2,000 words, <10 figures/tables, public notebook; must link Combine tracking to game performance | Football 30, data science 30, writeup 20, visualisation 20 | not started |
+| [GovTech Match AI hackathon](https://www.kaggle.com/competitions/gov-tech-match-ai-hackaton) (kudos) | 2027-01-31 | Writeup ≤1,500 words (EN/ES), public Run-All notebook agent (open models on Kaggle, web search without API keys), ≤5 min YouTube video, cover image | Effectiveness 30, reliability 25, technical 20, UX 15, impact 10 | not started |
+| [Soccer feature design hackathon](https://www.kaggle.com/competitions/soccer-feature-design-hackathon) ($10k) | 2027-02-17 | Writeup from the template plus a **private** notebook shared only with the host, writing `features.csv` (25–50 raw-aggregate features, ≥15 Opta/Wyscout pairs) | Concept 30, methodology 40, execution 30 | not started; **must not be open-sourced before results** |
+| [PetFinder AI Fur Good](https://www.kaggle.com/competitions/petfinder-ai-fur-good) ($50k) | 2027-02-28 | Writeup ≤1,500 words, ≤3 min video, public notebook, **live deployed system** kept online through judging, GitHub repo | Data science 30, impact 30, UX 20, cost 10, writeup 10 | not started |
+
+These score on a CSV but require a report if we reach the top:
+
+- **OFC 2027:** finalists (announced 2027-02-15) submit code, frozen models and a short method report. It must give the per-instrument APs, the fusion gain ΔAP = AP_fusion − max(AP_PM1000, AP_coherent), and how Day 2 data was used.
+- **Territorial convergence** (deadline 2027-03-31): a top 10 finish requires a public OSI-licensed notebook and a methodology post in Discussion by 2027-04-14.
+
+No writeup needed:
+
+- **FlagOS season 2** (2026-12-30): the umbrella page only. Submission rules live on the separate track-1 and track-2 competitions and require registering on the FlagOS site, so it is too late to start.
+- **5-day AI evaluation course:** a course, not a contest.
 
 ## Notes per competition
 
