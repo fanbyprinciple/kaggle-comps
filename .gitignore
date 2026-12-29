@@ -28,3 +28,15 @@ fork_ntl_guard/*.ipynb
 fork_ntl_guard/kernel-metadata.json
 logs/
 s6e12-oof-blend/push/
+# NFL BDB 2027: submitted 2026-12-29; publish code + writeup, never competition data or player-level tables
+nfl-bdb-2027/data/
+nfl-bdb-2027/kout/
+nfl-bdb-2027/notes/
+nfl-bdb-2027/push/
+nfl-bdb-2027/nb/executed.ipynb
+nfl-bdb-2027/**/*.csv
+nfl-bdb-2027/**/*.log
+__pycache__/
+# writeup work stays private until submitted
+soccer-feature-design-hackathon/
+govtech/
